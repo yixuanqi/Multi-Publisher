@@ -1,0 +1,40 @@
+# Local state, receipts, automation profiles and client configuration
+.local/
+workspace/
+profiles/
+*.sqlite*
+.env*
+*.log
+*.har
+*.pem
+auth*.json
+*-storage-state.json
+*.session
+# Outputs and private media
+exports/
+artifacts/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.zip
+*.7z
+*.rar
+*.apk
+*.aab
+*.png
+*.jpg
+*.jpeg
+*.webp
+# Development
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
