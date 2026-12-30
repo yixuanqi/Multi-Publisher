@@ -1,0 +1,33 @@
+{
+  "id": "astra-0302",
+  "date": "2026-12-30",
+  "game": {"name": "ASTRA · 星海漫游", "slug": "astra", "version": "0.30.2", "appId": "1238363"},
+  "label": "《下一次日出》首发记录",
+  "expected": {
+    "kit": "e31ec69e9f1e16ff0cc5c7411f644a4a773d66299d794d38fc55f7567c908d32",
+    "bundle": "573538f4dd95a9b41227ca305ae53a2aaa810c36867ada09c814aea0a11d9968",
+    "video": "dcf2c16e435a6c3bb59eea5db44011d485af79fe01dabf03cf8417317ea3a402"
+  },
+  "channels": {
+    "store": {
+      "title": "ASTRA · 星海漫游",
+      "tags": ["太空探索", "星际漫游", "天体物理"],
+      "receipt": "https://www.taptap.cn/app/1238363"
+    },
+    "taptap": {
+      "title": "【独立游戏自荐】我做了一款可以自由探索宇宙的游戏《星海漫游》",
+      "tags": [],
+      "receipt": "https://www.taptap.cn/moment/887383390158849113"
+    },
+    "xiaohongshu": {
+      "title": "我做了一款游戏，可以去别的星球看日出🚀",
+      "tags": ["独立游戏","游戏开发","太空探索","宇宙浪漫","宝藏小游戏","星海漫游","AI游戏开发","一个人做游戏"],
+      "receipt": "https://www.xiaohongshu.com/explore/6b34cadd000000000b00451d"
+    },
+    "zhihu": {
+      "title": "一个人开发一款太空探索游戏，如何让玩家真正感受到宇宙的浩瀚？",
+      "tags": ["太空探索","游戏","宇宙"],
+      "receipt": "https://zhuanlan.zhihu.com/p/2121655584281845972"
+    }
+  }
+}

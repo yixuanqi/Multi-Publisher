@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Multi-Publisher · 发行工作台</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="11" fill="#103335"/>
+          <g transform="rotate(-32 18 18)">
+            <circle cx="18" cy="18" r="8" fill="#93ead5"/>
+            <ellipse cx="18" cy="18" rx="15" ry="4.6" stroke="#effffb" stroke-width="1.7"/>
+          </g>
+          <circle cx="27" cy="8" r="1.7" fill="#fff"/>
+        </svg>Multi-Publisher
+      </div>
+      <span class="local">本机工作台</span>
+      <div class="actions">
+        <select id="campaign" aria-label="切换发行计划" hidden></select>
+        <button id="new" class="primary" disabled>＋ 新建计划</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <svg viewBox="0 0 514 160" fill="none" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+        <defs>
+          <pattern id="ticks" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#d2f4e5" opacity=".34"/></pattern>
+          <linearGradient id="planet" x1=".15" y1="0" x2=".85" y2=".9">
+            <stop stop-color="#b7f5df"/><stop offset=".49" stop-color="#5bb8a5"/><stop offset="1" stop-color="#145053"/>
+          </linearGradient>
+        </defs>
+        <path d="M0 0h514v160H0z" fill="url(#ticks)"/>
+        <g transform="translate(321 84) rotate(-18)">
+          <g stroke="#b2ece1" stroke-width=".8" opacity=".55">
+            <ellipse rx="242" ry="96"/><ellipse rx="179" ry="65" stroke-dasharray="3 6"/><ellipse rx="122" ry="40"/>
+          </g>
+          <circle r="52" fill="url(#planet)"/>
+          <path d="M-122 0a122 40 0 0 0 244 0" stroke="#d8fff0" stroke-width="1.1"/>
+          <circle cx="-143" cy="-39" r="6" fill="#f3c585"/><circle cx="92" cy="26" r="3" fill="white"/>
+        </g>
+        <path d="M178 97h12m-6-6v12m252-58h12m-6-6v12" stroke="#d6f9e8"/>
+      </svg>
+      <div class="eyebrow" id="meta">MULTI-PUBLISHER</div>
+      <h1 id="name">发行与宣发</h1>
+      <div id="summary">正在读取本机数据…</div>
+    </section>
+    <nav id="tabs" aria-label="工作区"></nav>
+    <div id="desk"></div>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

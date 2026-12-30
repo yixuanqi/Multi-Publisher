@@ -1,0 +1,14 @@
+{
+  "name": "multi-publisher",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地游戏发行与多渠道宣发工作台",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/cli.mjs serve",
+    "desk": "node src/cli.mjs",
+    "test": "node --test",
+    "check": "node src/cli.mjs doctor"
+  }
+}
